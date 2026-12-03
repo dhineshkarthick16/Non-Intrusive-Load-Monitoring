@@ -1,0 +1,12 @@
+,Air Conditioner,Compact Fluorescent Lamp,Fan,Fridge,Hairdryer,Heater,Incandescent Light Bulb,Laptop,Microwave,Vacuum,Washing Machine
+Air Conditioner,422,0,289,11,24,4,37,0,12,8,25
+Compact Fluorescent Lamp,0,730,0,0,0,0,0,150,0,0,0
+Fan,181,0,508,1,0,0,127,0,0,0,23
+Fridge,37,0,14,168,12,11,37,38,0,0,42
+Hairdryer,38,0,0,32,822,60,0,20,0,0,20
+Heater,0,0,0,39,213,48,0,0,32,1,7
+Incandescent Light Bulb,35,0,125,40,0,0,372,0,20,0,0
+Laptop,0,57,19,42,1,0,0,704,0,0,5
+Microwave,3,0,5,1,0,1,4,0,859,21,22
+Vacuum,40,0,0,41,0,0,0,0,20,190,1
+Washing Machine,38,0,5,38,24,2,18,24,10,0,141
