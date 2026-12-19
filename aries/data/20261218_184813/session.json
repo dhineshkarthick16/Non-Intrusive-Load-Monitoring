@@ -1,0 +1,18 @@
+{
+  "port": "COM14",
+  "baud": 115200,
+  "record_s": 120,
+  "transition_s": 20,
+  "combos": [
+    "NO_LOAD",
+    "BULB",
+    "CHARGER",
+    "IRON",
+    "BULB+IRON",
+    "CHARGER+IRON",
+    "BULB+CHARGER+IRON",
+    "BULB+CHARGER"
+  ],
+  "lsb_v": 0.002,
+  "start": "2026-12-18T18:48:13.046287"
+}
